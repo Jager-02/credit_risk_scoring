@@ -1,0 +1,9 @@
+# Variables de entorno
+venv/
+.env
+
+# Archivos de configuración
+.ipynb_checkpoints/
+
+# Archivos de Python
+__pycache__/
