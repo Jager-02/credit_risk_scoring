@@ -7,3 +7,7 @@ venv/
 
 # Archivos de Python
 __pycache__/
+
+# Data
+data/
+docs/ruta.md
