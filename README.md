@@ -1,5 +1,5 @@
 # Scoring de Riesgo Crediticio e Interpretabilidad
-### Diego Cuestas - Análista de datos
+### Diego Cuestas - Analista de datos
 
 Una institución financiera necesita mejorar su proceso de originación de crédito. Aprobar a clientes de alto riesgo genera pérdidas por morosidad (default), mientras que rechazar a buenos pagadores representa costo de oportunidad (intereses perdidos).
 
@@ -15,3 +15,10 @@ Construir un análisis exploratorio profundo y un modelo predictivo end-to-end e
 - Scikit-learn
 ### Interpretabilidad
 - SHAP
+
+#### Enlace del dataset: https://www.kaggle.com/competitions/GiveMeSomeCredit/data
+
+El archivo utilizado es cs-training.csv
+
+#### Ruta local donde debe colocarse el archivo: 
+data/raw/cs-training.csv
