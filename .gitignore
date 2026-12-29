@@ -1,13 +1,17 @@
-# Variables de entorno
+# Entornos virtuales
+env/
 venv/
 .env
 
-# Archivos de configuración
+# Jupyter y Python
 .ipynb_checkpoints/
-
-# Archivos de Python
 __pycache__/
+*.pyc
 
-# Data
+# Data y apuntes locales
 data/
 docs/ruta.md
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
