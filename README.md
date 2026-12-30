@@ -22,3 +22,5 @@ El archivo utilizado es cs-training.csv
 
 #### Ruta local donde debe colocarse el archivo: 
 data/raw/cs-training.csv
+
+> **Nota de metodología y uso de IA:** La exploración de datos, el código en Pandas, la depuración de anomalías y la interpretación de resultados fueron realizados de forma independiente. Se utilizó IA generativa (Gemini) únicamente como **supervisor técnico** (revisión de lógica y sesgos) y para **estandarizar el formato Markdown** de presentación final.
